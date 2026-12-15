@@ -1,0 +1,12 @@
+#!/bin/sh
+HERE=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+if [ -n "${APPIMAGE:-}" ]; then
+ export DISPERSION_HOME="$(dirname "$APPIMAGE")/.."
+else
+ export DISPERSION_HOME="${DISPERSION_HOME:-$PWD}"
+fi
+mkdir -p "$DISPERSION_HOME/work/tmp" "$DISPERSION_HOME/work/cache" "$DISPERSION_HOME/work/config"
+export TMPDIR="$DISPERSION_HOME/work/tmp"
+export XDG_CACHE_HOME="$DISPERSION_HOME/work/cache"
+export XDG_CONFIG_HOME="$DISPERSION_HOME/work/config"
+exec "$HERE/usr/bin/Dispersion" "$@"

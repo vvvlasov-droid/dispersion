@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Дисперсия
+Comment=Дисперсионный анализ полевых опытов
+Exec=Dispersion
+Icon=dispersion
+Categories=Science;Education;
+Terminal=false
