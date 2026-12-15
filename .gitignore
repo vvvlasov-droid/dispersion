@@ -1,0 +1,26 @@
+# Local environments, downloaded dependencies, builds and caches
+/work/
+/dist/
+/reports/
+/.venv/
+/venv/
+__pycache__/
+*.py[cod]
+*.spec
+*.log
+*.tmp
+
+# Local experiment files; keep only the supplied examples
+*.disp.json
+!/examples/*.disp.json
+
+# Credentials and editor/OS files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
